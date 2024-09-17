@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Neural Network</title>
+    <link rel="stylesheet" href="home-style.css">
+</head>
+<body>
+
+
+<header>
+    <div class="nav">
+        <a href="home.html">Home</a>
+        <a href="" id="aboutLink">About</a>
+        <a href="Train.html">Train</a>
+
+    </div>
+</header>
+
+<p class="ai">AI</p>
+
+<div class="text-content">
+    <h2 class = "title">Neural Network<span>Classification</span></h2>
+    <p>Welcome to Fruit Classification system. You can build your own neural network using our training data, then you can
+        test it entering your own data. The system is about fruit classification. You can enter a numeric value of sweetness and
+        color of these fruits (Apple, Orange, Banana) and the system is going to predict the fruit from your inputs.</p>
+</div>
+
+<img class="img1" src="cover.png" alt=""  loading="">
+
+<div class="popup" id="aboutPopup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <h2>Fruit Recognition with Neural Network</h2>
+        <p>Explore the world of AI with our Fruit Recognition project, where a Neural Network distinguishes between Apples, Bananas,
+            and Oranges based on visual features. The methodology involves data representation with sweetness and color attributes.
+            Users can customize the Neural Network, input dynamic data, configure training parameters, and evaluate model accuracy
+            in real-time.</p>
+        <p>We have created a data set to train the network. We set initial weights and threshold values to start building the neurons.
+            The data contains fruit types, their color and sweetness. Then we have created forward propagation to construct the layers, then we created
+            backward propagation to correct the weights in order to get a better actual output. We calculated the average error and accuracy.</p>
+        <p>You can test the network by entering a numeric values of color and sweetness and then you can test if the results are correct yourself.</p>
+
+    </div>
+</div>
+
+
+</body>
+
+<script>
+    document.getElementById('aboutLink').addEventListener('click', function(event) {
+        event.preventDefault(); // Prevent the default behavior of the anchor
+        document.getElementById('aboutPopup').style.display = 'block';
+    });
+
+    // Close the pop-up when the close button is clicked
+    function closePopup() {
+        document.getElementById('aboutPopup').style.display = 'none';
+    }
+
+
+
+</script>
+</html>

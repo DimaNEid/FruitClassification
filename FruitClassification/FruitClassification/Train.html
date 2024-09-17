@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Neural Network</title>
+    <link rel="stylesheet" href="home-style.css">
+    <link rel="stylesheet" href="Train-style.css">
+
+</head>
+<body>
+
+
+<header>
+    <div class="nav">
+        <a href="home.html">Home</a>
+        <a href="" id="aboutLink">About</a>
+        <a href="Train.html">Train</a>
+
+    </div>
+</header>
+
+<p class="ai">AI</p>
+<img style="filter: brightness(100%)" class="img1" src="cover.png" alt="">
+<div class="input">
+    <form id="fruitForm">
+
+        <label for="neurons">Number of Neurons in Hidden Layer:</label>
+        <input type="number" id="neurons" name="neurons" min="1" required>
+
+        <label for="learningRate">Learning Rate (0.0001 - 1.0):</label>
+        <input type="number" id="learningRate" name="learningRate" step="0.0001" min="0.0001" max="1.0" required>
+
+        <label for="epochs">Number of Epochs (1 - 1000):</label>
+        <input type="number" id="epochs" name="epochs" min="1" max="1000" required>
+
+
+        <label for="goal">Goal:</label>
+        <input type="text" id="goal" name="goal" required>
+
+        <label for="actFunH">Activation Function (Hidden):</label>
+      <select id="actFunH" name="activation" required>
+          <option style="color:black" value="Tanh">Tanh</option>
+          <option style="color:black" value="Relu">Relu</option>
+      </select>
+
+        <label for="actFunO">Activation Function (Output):</label>
+        <select id="actFunO" >
+            <option style="color:black" value="Tanh">Tanh</option>
+            <option style="color:black" value="Sigmoid">Sigmoid</option>
+            <option style="color:black" value="Softmax">Softmax</option>
+        </select>
+
+        <label for="errorFun">Error Function:</label>
+        <select id="errorFun" >
+            <option style="color:black" value="MSE">MSE</option>
+            <option style="color:black" value="CrossEntropy">Cross Entropy</option>
+        </select>
+    </form>
+</div>
+
+<div class="output">
+    <p id="accuracy">Accuracy :</p>
+</div>
+
+<div class="input1">
+    <h2 style="font-size:1.2em">Testing Input Data</h2>
+    <form id="testingForm">
+
+
+        <label for="sweetness">Sweetness:</label>
+        <input type="number" step="0.01" id="sweetness" required>
+
+        <label for="color">Color:</label>
+        <input type="number" step="0.01" id="color" required>
+
+        <p style="font-size:1.2em; " id="predictedOutput"></p>
+    </form>
+</div>
+
+
+<div class="button-cont">
+    <button class="button" id="neuralNetworkForm" onclick="doo()" >Train Model</button>
+    <button  class="button" onclick="testFruit()">Test Model</button>
+</div>
+
+
+
+<div class="popup" id="aboutPopup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <h2>Fruit Recognition with Neural Network</h2>
+        <p>Explore the world of AI with our Fruit Recognition project, where a Neural Network distinguishes between Apples, Bananas,
+            and Oranges based on visual features. The methodology involves data representation with sweetness and color attributes.
+            Users can customize the Neural Network, input dynamic data, configure training parameters, and evaluate model accuracy
+            in real-time. Experience the seamless fusion of user interaction and advanced technology in fruit classification.</p>
+        <p>We have created a data set to train the network. We set initial weights and threshold values to start building the neurons.
+            The data contains fruit types, their color and sweetness. Then we have created forward propagation to construct the layers, then we created
+            backward propagation to correct the weights in order to get a better actual output. We calculated the average error and accuracy.</p>
+        <p>You can test the network by entering a numeric values of color and sweetness and then you can test if the results are correct yourself.</p>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    document.getElementById('aboutLink').addEventListener('click', function(event) {
+        event.preventDefault(); // Prevent the default behavior of the anchor
+        document.getElementById('aboutPopup').style.display = 'block';
+    });
+
+    function closePopup() {
+        document.getElementById('aboutPopup').style.display = 'none';
+    }
+
+
+</script>
+</body>
+</html>

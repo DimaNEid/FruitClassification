@@ -1,0 +1,101 @@
+.output {
+    position: absolute;
+    top:110px;
+    left:520px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width: 295px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    color: white;
+    height: 60px;
+}
+
+.input1{
+    position: absolute;
+    top:250px;
+    left:520px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width:290px;
+    display: flex;
+    flex-direction: column;
+    color:white;
+}
+.input{
+    position: absolute;
+    top:90px;
+    left:80px;
+    //background-color: #fff;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    color:white;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="number"], input[type="text"], select {
+   background: transparent;
+    backdrop-filter: blur(10px);
+    width: 100%;
+    padding: 8.5px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: white;
+}
+
+.input-group input[type="reset"] {
+    margin-left: 8%; /* Adjust margin between buttons */
+}
+
+
+
+.button-cont {
+    top: 620px;
+    position: absolute;
+    left: 550px;
+    display: flex;
+    flex-direction:row;
+}
+
+.button{
+    width:130px;
+    display: inline-block;
+    margin-right: 20px;
+    padding: 10px 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1em;
+    color: #0f141a;
+    border-radius: 8px;
+    background-color: whitesmoke;
+    transition: background-color 0.2s, color 0.2s;
+    cursor: pointer;
+
+}
+
+.button:last-child {
+    margin-right: 0;
+}
+
+.button:hover {
+    background-color: #85858a;
+    color: #fff;
+}

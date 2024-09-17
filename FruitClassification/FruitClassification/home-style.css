@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+    margin:0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url('cover.png');
+    height: 110vh;
+    width: 100%;
+}
+
+.img1{
+    position: relative;
+    width:100%;
+    height:110vh;
+
+
+}
+
+
+header {
+    position: absolute;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    z-index: 1000;
+    margin-top: 8px;
+
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    margin-right:80px;
+    font-size:17px;
+}
+
+.ai{
+    margin-top: 20px;
+    color: white;
+    position: absolute;
+    font-size: 25px;
+    left: 100px;
+    z-index: 555;
+}
+
+
+.text-content{
+    position: absolute;
+    top: 23%;
+    color: white;
+    margin: 0 95px;
+    z-index: 555;
+}
+
+.text-content .title{
+    font-size: 3.7em;
+    font-weight: 700 ;
+    text-shadow: #1e1c1c;
+    margin-bottom: 20px;
+    transform: translateY(-50px);
+    opacity: 0;
+}
+.text-content .title{
+    transform: translateY(0);
+    opacity: 1;
+    transition: 1s ease;
+    transition-delay: 0.3s;
+    transition-property: transform,opacity;
+}
+
+
+.text-content .title span{
+    font-size: 0.3em;
+    font-weight: 300;
+    margin-left: 5px;
+}
+
+.text-content p{
+    max-width: 570px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    text-shadow: #2d2b2b;
+    padding: 20px;
+    border-radius:10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-right: 1px solid rgba(255,255,255,0.1);
+    transform: translateX(-80px);
+    opacity:0;
+}
+
+.text-content p{
+    transform: translateX(0);
+    opacity:1;
+    transition: 1s ease;
+    transition-delay: 0.3s;
+    transition-property: transform,opacity;
+}
+
+.popup {
+    z-index: 1000;
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    color: #0f141a;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.popup-content {
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding:10px 20px;
+    background: white;
+    text-align: center;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+.text-content {
+    opacity: 0;
+    animation: fadeInUp 2s ease-in-out forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
